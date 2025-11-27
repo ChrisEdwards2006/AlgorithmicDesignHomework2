@@ -1,0 +1,354 @@
+<html>
+<head>
+<title>Main.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #7a7e85;}
+.s1 { color: #bcbec4;}
+.s2 { color: #cf8e6d;}
+.s3 { color: #bcbec4;}
+.s4 { color: #6aab73;}
+.s5 { color: #2aacb8;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Main.java</font>
+</center></td></tr></table>
+<pre><span class="s0">//Christopher Edwards</span>
+<span class="s2">import </span><span class="s1">java</span><span class="s3">.</span><span class="s1">util</span><span class="s3">.</span><span class="s1">Random</span><span class="s3">;</span>
+<span class="s2">import </span><span class="s1">java</span><span class="s3">.</span><span class="s1">util</span><span class="s3">.</span><span class="s1">Scanner</span><span class="s3">;</span>
+
+<span class="s2">public class </span><span class="s1">Main </span><span class="s3">{</span>
+
+    <span class="s2">public static void </span><span class="s1">main</span><span class="s3">(</span><span class="s1">String</span><span class="s3">[] </span><span class="s1">args</span><span class="s3">) {</span>
+
+        <span class="s1">Scanner input </span><span class="s3">= </span><span class="s2">new </span><span class="s1">Scanner</span><span class="s3">(</span><span class="s1">System</span><span class="s3">.</span><span class="s1">in</span><span class="s3">);</span>
+
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;You are a prisoner playing games in the Colosseum in ancient rome! If you , Ceaser will spare you; you will become wealthy&quot;</span><span class="s3">);</span>
+        <span class="s1">String weapon </span><span class="s3">= (</span><span class="s4">&quot;nothing&quot;</span><span class="s3">);</span>
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;This is a game of LUCK and a little skill, choose wisely&quot;</span><span class="s3">);</span>
+        <span class="s1">Random random </span><span class="s3">= </span><span class="s2">new </span><span class="s1">Random</span><span class="s3">();</span>
+
+        <span class="s1">String NPCweapon </span><span class="s3">= (</span><span class="s4">&quot;nothing&quot;</span><span class="s3">);</span>
+        <span class="s2">int </span><span class="s1">NPCchoice </span><span class="s3">= </span><span class="s1">random</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">(</span><span class="s5">2</span><span class="s3">);</span>
+
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">NPCchoice </span><span class="s3">== </span><span class="s5">0</span><span class="s3">) {</span>
+            <span class="s1">NPCweapon </span><span class="s3">= (</span><span class="s4">&quot;their fist&quot;</span><span class="s3">);</span>
+        <span class="s3">} </span><span class="s2">else if </span><span class="s3">(</span><span class="s1">NPCchoice </span><span class="s3">== </span><span class="s5">1</span><span class="s3">) {</span>
+            <span class="s1">NPCweapon </span><span class="s3">= (</span><span class="s4">&quot;a shield&quot;</span><span class="s3">);</span>
+        <span class="s3">} </span><span class="s2">else </span><span class="s3">{</span>
+            <span class="s1">NPCweapon </span><span class="s3">= (</span><span class="s4">&quot;a sword&quot;</span><span class="s3">);</span>
+        <span class="s3">}</span>
+        <span class="s0">//players choice</span>
+        <span class="s1">String response</span><span class="s3">=</span><span class="s4">&quot;&quot;</span><span class="s3">;</span>
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;</span><span class="s2">\n</span><span class="s4">&quot;</span><span class="s3">+</span><span class="s4">&quot;your opponent chooses &quot; </span><span class="s3">+ </span><span class="s1">NPCweapon</span><span class="s3">);</span>
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;</span><span class="s2">\n</span><span class="s4">&quot;</span><span class="s3">+</span><span class="s4">&quot;choose your weapon?&quot; </span><span class="s3">+ </span><span class="s4">&quot;</span><span class="s2">\n </span><span class="s4">Type 1 for a shield&quot; </span><span class="s3">+ </span><span class="s4">&quot;</span><span class="s2">\n </span><span class="s4">Type 2 for a sword&quot; </span><span class="s3">+ </span><span class="s4">&quot;</span><span class="s2">\n </span><span class="s4">type 3 to use your fist&quot;</span><span class="s3">);</span>
+        <span class="s2">int </span><span class="s1">weaponID </span><span class="s3">= </span><span class="s1">input</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">();</span>
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">weaponID </span><span class="s3">&gt; </span><span class="s5">3 </span><span class="s3">|| </span><span class="s1">weaponID </span><span class="s3">&lt;= </span><span class="s5">0</span><span class="s3">) {</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;invalid input&quot;</span><span class="s3">);</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+        <span class="s3">}</span>
+        <span class="s0">/*Sword beats fist-3 
+        fist beats shield-1 
+        shield beats sword-2 
+         */</span>
+        <span class="s2">boolean </span><span class="s1">injured </span><span class="s3">= </span><span class="s2">false</span><span class="s3">;</span>
+
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">NPCchoice </span><span class="s3">== </span><span class="s5">0</span><span class="s3">)</span><span class="s0">//a fist</span>
+        <span class="s3">{</span>
+            <span class="s2">if </span><span class="s3">(</span><span class="s1">weaponID </span><span class="s3">== </span><span class="s5">1</span><span class="s3">) {</span>
+
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your opponent punched through your shield and defeated you, you have lost&quot;</span><span class="s3">);</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot; would you like to continue injured? or give up? type 1 for yes, type 2 for no&quot;</span><span class="s3">);</span>
+                <span class="s2">int </span><span class="s1">ans </span><span class="s3">= </span><span class="s1">input</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">();</span>
+                <span class="s2">if </span><span class="s3">(</span><span class="s1">ans</span><span class="s3">==</span><span class="s5">1</span><span class="s3">)</span>
+                <span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you are injured, this will impact you next round&quot;</span><span class="s3">);</span>
+                    <span class="s1">injured </span><span class="s3">= </span><span class="s2">true</span><span class="s3">;</span>
+                <span class="s3">}</span>
+                <span class="s2">else if </span><span class="s3">(</span><span class="s1">ans</span><span class="s3">==</span><span class="s5">2</span><span class="s3">)</span>
+                <span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you have forfeited the match, you lost&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                <span class="s3">}</span>
+                <span class="s2">else </span><span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;invalid input&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                <span class="s3">}</span>
+
+            <span class="s3">} </span><span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponID </span><span class="s3">== </span><span class="s5">2</span><span class="s3">) {</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;You sliced your opponents fist &amp; won the first round&quot;</span><span class="s3">);</span>
+                <span class="s1">injured</span><span class="s3">=</span><span class="s2">false</span><span class="s3">;</span>
+            <span class="s3">}</span>
+            <span class="s2">else </span><span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you had a fist fight with you opponent, you both were too injured to continue to fight.&quot;</span><span class="s3">);</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot; would you like to continue injured? or give up? type 1 for yes, type 2 for no&quot;</span><span class="s3">);</span>
+                <span class="s2">int </span><span class="s1">ans </span><span class="s3">= </span><span class="s1">input</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">();</span>
+                <span class="s2">if </span><span class="s3">(</span><span class="s1">ans</span><span class="s3">==</span><span class="s5">1</span><span class="s3">)</span>
+                <span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you are injured, this will impact you next round&quot;</span><span class="s3">);</span>
+                    <span class="s1">injured </span><span class="s3">= </span><span class="s2">true</span><span class="s3">;</span>
+                <span class="s3">}</span>
+                <span class="s2">else if </span><span class="s3">(</span><span class="s1">ans</span><span class="s3">==</span><span class="s5">2</span><span class="s3">)</span>
+                <span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you have forfeited the match, you lost&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                <span class="s3">}</span>
+                <span class="s2">else </span><span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;invalid input&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                <span class="s3">}</span>
+            <span class="s3">}</span>
+
+        <span class="s3">}</span>
+        <span class="s2">else if </span><span class="s3">(</span><span class="s1">NPCchoice </span><span class="s3">== </span><span class="s5">1</span><span class="s3">)</span><span class="s0">//a shield</span>
+        <span class="s3">{</span>
+            <span class="s2">if </span><span class="s3">(</span><span class="s1">weaponID </span><span class="s3">== </span><span class="s5">1</span><span class="s3">) {</span>
+
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you and your opponent could not get past each-others shields. This ended in a draw, you both move on.&quot;</span><span class="s3">);</span>
+                <span class="s1">injured</span><span class="s3">=</span><span class="s2">false</span><span class="s3">;</span>
+            <span class="s3">}</span>
+            <span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponID </span><span class="s3">== </span><span class="s5">2</span><span class="s3">) {</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your sword got stuck inside you opponents shield. they quickly disarm you and defeat you;&quot;</span><span class="s3">);</span>
+
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot; would you like to continue injured? or give up? type 1 for yes, type 2 for no&quot;</span><span class="s3">);</span>
+                <span class="s2">int </span><span class="s1">ans </span><span class="s3">= </span><span class="s1">input</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">();</span>
+                <span class="s2">if </span><span class="s3">(</span><span class="s1">ans</span><span class="s3">==</span><span class="s5">1</span><span class="s3">)</span>
+                <span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you are injured, this will impact you next round&quot;</span><span class="s3">);</span>
+                    <span class="s1">injured </span><span class="s3">= </span><span class="s2">true</span><span class="s3">;</span>
+                <span class="s3">}</span>
+                <span class="s2">else if </span><span class="s3">(</span><span class="s1">ans</span><span class="s3">==</span><span class="s5">2</span><span class="s3">)</span>
+                <span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you have forfeited the match, you lost&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                <span class="s3">}</span>
+                <span class="s2">else </span><span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;invalid input&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                <span class="s3">}</span>
+            <span class="s3">}</span>
+            <span class="s2">else </span><span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;You took away your opponents shield and defeated them. You move on to the next round&quot;</span><span class="s3">);</span>
+                <span class="s1">injured</span><span class="s3">=</span><span class="s2">false</span><span class="s3">;</span>
+            <span class="s3">}</span>
+        <span class="s3">}</span>
+        <span class="s2">else if </span><span class="s3">(</span><span class="s1">NPCchoice </span><span class="s3">== </span><span class="s5">2</span><span class="s3">)</span><span class="s0">//a sword</span>
+            <span class="s3">{</span>
+                <span class="s2">if </span><span class="s3">(</span><span class="s1">weaponID </span><span class="s3">== </span><span class="s5">1</span><span class="s3">) {</span>
+
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you block your opponents sword swings with your shield and defeat them. You move on to the next round.&quot;</span><span class="s3">);</span>
+                    <span class="s1">injured</span><span class="s3">=</span><span class="s2">false</span><span class="s3">;</span>
+                <span class="s3">} </span><span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponID </span><span class="s3">== </span><span class="s5">2</span><span class="s3">) {</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you and you opponent have a tough sword fight. You manage to win but are injured in the process&quot;</span><span class="s3">);</span>
+                    <span class="s1">injured </span><span class="s3">= </span><span class="s2">true</span><span class="s3">;</span>
+                <span class="s3">} </span><span class="s2">else </span><span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;You got sliced by your opponent and defeated&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot; would you like to continue injured? or give up? type 1 for yes, type 2 for no&quot;</span><span class="s3">);</span>
+                    <span class="s2">int </span><span class="s1">ans </span><span class="s3">= </span><span class="s1">input</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">();</span>
+                    <span class="s2">if </span><span class="s3">(</span><span class="s1">ans</span><span class="s3">==</span><span class="s5">1</span><span class="s3">)</span>
+                    <span class="s3">{</span>
+                        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you are injured, this will impact you next round&quot;</span><span class="s3">);</span>
+                        <span class="s1">injured </span><span class="s3">= </span><span class="s2">true</span><span class="s3">;</span>
+                    <span class="s3">}</span>
+                    <span class="s2">else if </span><span class="s3">(</span><span class="s1">ans</span><span class="s3">==</span><span class="s5">2</span><span class="s3">)</span>
+                    <span class="s3">{</span>
+                        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you have forfeited the match, you lost&quot;</span><span class="s3">);</span>
+                        <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                    <span class="s3">}</span>
+                    <span class="s2">else </span><span class="s3">{</span>
+                        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;invalid input&quot;</span><span class="s3">);</span>
+                        <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                    <span class="s3">}</span>
+                <span class="s3">}</span>
+
+            <span class="s3">}</span>
+
+        <span class="s2">int </span><span class="s1">NPCchoice2 </span><span class="s3">= </span><span class="s1">random</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">(</span><span class="s5">2</span><span class="s3">);</span>
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">NPCchoice2 </span><span class="s3">== </span><span class="s5">0</span><span class="s3">) {</span>
+            <span class="s1">NPCweapon </span><span class="s3">= (</span><span class="s4">&quot;a spear&quot;</span><span class="s3">);</span>
+        <span class="s3">}</span>
+        <span class="s2">else if </span><span class="s3">(</span><span class="s1">NPCchoice2 </span><span class="s3">== </span><span class="s5">1</span><span class="s3">) {</span>
+            <span class="s1">NPCweapon </span><span class="s3">= (</span><span class="s4">&quot;a slingshot&quot;</span><span class="s3">);</span>
+        <span class="s3">}</span>
+        <span class="s2">else </span><span class="s3">{</span>
+            <span class="s1">NPCweapon </span><span class="s3">= (</span><span class="s4">&quot;a bottle of poison&quot;</span><span class="s3">);</span>
+        <span class="s3">}</span>
+
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you have survived the first round you move on to the next round&quot; </span><span class="s3">+ </span><span class="s4">&quot;</span><span class="s2">\n</span><span class="s4">&quot;</span><span class="s3">);</span>
+        <span class="s2">boolean </span><span class="s1">punishment </span><span class="s3">= </span><span class="s2">false</span><span class="s3">;</span>
+        <span class="s2">int </span><span class="s1">optionA</span><span class="s3">=</span><span class="s5">1</span><span class="s3">;</span>
+<span class="s0">//only print if player is injured</span>
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">injured </span><span class="s3">== </span><span class="s2">true</span><span class="s3">)</span>
+        <span class="s3">{</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;would you like to be healed from all injuries in exchange of loosing the ability to see what your opponent will choose first? type 1 for yes, type 2 for no&quot;</span><span class="s3">);</span>
+            <span class="s1">optionA</span><span class="s3">=</span><span class="s1">input</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">();</span>
+            <span class="s2">if </span><span class="s3">(</span><span class="s1">optionA </span><span class="s3">== </span><span class="s5">1</span><span class="s3">)</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you were healed of your injuries, you move on to the next round without knowing what you opponent will choose&quot;</span><span class="s3">);</span>
+                <span class="s1">punishment </span><span class="s3">= </span><span class="s2">true</span><span class="s3">;</span>
+                <span class="s1">injured </span><span class="s3">= </span><span class="s2">false</span><span class="s3">;</span>
+            <span class="s3">}</span>
+            <span class="s2">else if </span><span class="s3">(</span><span class="s1">optionA </span><span class="s3">== </span><span class="s5">2</span><span class="s3">)</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you remain injured...&quot;</span><span class="s3">);</span>
+                <span class="s1">punishment </span><span class="s3">= </span><span class="s2">true</span><span class="s3">;</span>
+            <span class="s3">}</span>
+            <span class="s2">else</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;invalid input&quot;</span><span class="s3">);</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+            <span class="s3">}</span>
+        <span class="s3">}</span>
+        <span class="s2">else</span>
+        <span class="s3">{</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you are uninjured&quot;</span><span class="s3">);</span>
+            <span class="s1">punishment</span><span class="s3">=</span><span class="s2">false</span><span class="s3">;</span>
+        <span class="s3">}</span>
+        <span class="s0">//health player get to know what the NPC chooses before their choice</span>
+
+        <span class="s2">if</span><span class="s3">(</span><span class="s1">punishment</span><span class="s3">==</span><span class="s2">false</span><span class="s3">)</span>
+        <span class="s3">{</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your opponent chooses &quot; </span><span class="s3">+ </span><span class="s1">NPCweapon</span><span class="s3">);</span>
+        <span class="s3">}</span>
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;</span><span class="s2">\n</span><span class="s4">&quot;</span><span class="s3">+</span><span class="s4">&quot;The next round is a competition to kill the lion; the first to slay the beast moves on&quot; </span><span class="s3">+ </span><span class="s4">&quot;</span><span class="s2">\n </span><span class="s4">Type 1 for spear&quot; </span><span class="s3">+ </span><span class="s4">&quot;</span><span class="s2">\n </span><span class="s4">Type 2 for a slingshot&quot; </span><span class="s3">+ </span><span class="s4">&quot;</span><span class="s2">\n </span><span class="s4">Typer 3 for a bottle of poison&quot;</span><span class="s3">);</span>
+        <span class="s2">int </span><span class="s1">weaponchoice2 </span><span class="s3">= </span><span class="s1">input</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">();</span>
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">&gt; </span><span class="s5">3 </span><span class="s3">|| </span><span class="s1">weaponchoice2 </span><span class="s3">&lt;= </span><span class="s5">0</span><span class="s3">) {</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;invalid input&quot;</span><span class="s3">);</span>
+        <span class="s3">}</span>
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">punishment</span><span class="s3">==</span><span class="s2">true</span><span class="s3">) {</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your opponent chooses &quot; </span><span class="s3">+ </span><span class="s1">NPCweapon</span><span class="s3">);</span>
+        <span class="s3">}</span>
+        <span class="s0">/*spear beats poison 
+         poison   beats slingshot 
+          sling beats spear 
+         */</span>
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">NPCchoice2 </span><span class="s3">== </span><span class="s5">0</span><span class="s3">)</span><span class="s0">// spear</span>
+        <span class="s3">{</span>
+            <span class="s2">if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">1</span><span class="s3">)</span><span class="s0">//spear</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you both throw your spear at the lion; this ends in a draw but you sustain injuries in the proccess&quot;</span><span class="s3">);</span>
+                <span class="s2">if </span><span class="s3">(</span><span class="s1">injured </span><span class="s3">= </span><span class="s2">false</span><span class="s3">) {</span>
+                    <span class="s1">injured </span><span class="s3">= </span><span class="s2">true</span><span class="s3">;</span>
+                <span class="s3">} </span><span class="s2">else </span><span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you remain injured&quot;</span><span class="s3">);</span>
+                <span class="s3">}</span>
+            <span class="s3">}</span>
+            <span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">2</span><span class="s3">)</span><span class="s0">//slingshot</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you out ranged you opponent and slayed the lion! you move on the the next round&quot;</span><span class="s3">);</span>
+            <span class="s3">}</span>
+            <span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">3</span><span class="s3">)</span><span class="s0">//poison</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your poison worked too slow,your opponent defeated the lion before you! you have lost&quot;</span><span class="s3">);</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+            <span class="s3">}</span>
+        <span class="s3">}</span>
+
+        <span class="s2">else if </span><span class="s3">(</span><span class="s1">NPCchoice2 </span><span class="s3">== </span><span class="s5">1</span><span class="s3">)</span><span class="s0">// sling</span>
+        <span class="s3">{</span>
+            <span class="s2">if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">1</span><span class="s3">)</span><span class="s0">//spear</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you were outranged by your opponents slingshot and could not kill the lion before them. you have lost&quot;</span><span class="s3">);</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+            <span class="s3">}</span>
+            <span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">2</span><span class="s3">)</span><span class="s0">//slingshot</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you both attack the lion with a slingshot&quot;</span><span class="s3">);</span>
+                <span class="s2">if </span><span class="s3">(</span><span class="s1">injured </span><span class="s3">== </span><span class="s2">false</span><span class="s3">) {</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your injuries caught up to you and you have fallen to the lion&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                <span class="s3">} </span><span class="s2">else </span><span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you both end up killing it and moving to the final round&quot;</span><span class="s3">);</span>
+                <span class="s3">}</span>
+            <span class="s3">}</span>
+            <span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">3</span><span class="s3">)</span><span class="s0">//poison</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your poison allowed you to make the lion attack your opponent instead of you. You move on to the next round&quot;</span><span class="s3">);</span>
+            <span class="s3">}</span>
+        <span class="s3">}</span>
+
+        <span class="s2">else if </span><span class="s3">(</span><span class="s1">NPCchoice2 </span><span class="s3">== </span><span class="s5">2</span><span class="s3">)</span><span class="s0">// poison</span>
+        <span class="s3">{</span>
+            <span class="s2">if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">1</span><span class="s3">)</span><span class="s0">//spear</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your spear killed the lion before your opponents potent poison! you move on to the final round&quot;</span><span class="s3">);</span>
+            <span class="s3">}</span>
+            <span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">2</span><span class="s3">)</span><span class="s0">//slingshot</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;The lion charged towards you, because it disliked the smell of your opponents poison. You were defeated&quot;</span><span class="s3">);</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+            <span class="s3">}</span>
+            <span class="s2">else if </span><span class="s3">(</span><span class="s1">weaponchoice2 </span><span class="s3">== </span><span class="s5">3</span><span class="s3">)</span><span class="s0">//poison</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you both run from the lion waiting for your poison to work&quot;</span><span class="s3">);</span>
+                <span class="s2">if </span><span class="s3">(</span><span class="s1">injured </span><span class="s3">== </span><span class="s2">false</span><span class="s3">) {</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you outlived you opponent; you move on to the FINAL ROUND!&quot;</span><span class="s3">);</span>
+                <span class="s3">} </span><span class="s2">else </span><span class="s3">{</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;your injuries left you at a disadvantage! Unfortunately the lion has devoured you&quot;</span><span class="s3">);</span>
+                    <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+                <span class="s3">}</span>
+            <span class="s3">}</span>
+
+        <span class="s3">}</span>
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;</span><span class="s2">\n</span><span class="s4">&quot;</span><span class="s3">+</span><span class="s4">&quot;The FINAL ROUND is an archery competition, first to accurately hit the target wins the games&quot;</span><span class="s3">);</span>
+
+        <span class="s0">//Target calculations</span>
+
+        <span class="s2">int </span><span class="s1">min </span><span class="s3">= </span><span class="s1">random</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">(</span><span class="s5">25</span><span class="s3">);</span>
+        <span class="s2">int </span><span class="s1">max </span><span class="s3">= </span><span class="s1">random</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">(</span><span class="s1">min</span><span class="s3">, </span><span class="s5">100</span><span class="s3">);</span>
+        <span class="s2">if</span><span class="s3">((</span><span class="s1">max</span><span class="s3">-</span><span class="s1">min</span><span class="s3">)&lt;</span><span class="s5">5</span><span class="s3">) </span><span class="s0">//ensures distances are not too close together</span>
+        <span class="s3">{</span>
+            <span class="s1">max</span><span class="s3">=</span><span class="s1">max</span><span class="s3">+</span><span class="s5">5</span><span class="s3">;</span>
+        <span class="s3">}</span>
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;The target is between &quot; </span><span class="s3">+ </span><span class="s1">min </span><span class="s3">+ </span><span class="s4">&quot; and &quot; </span><span class="s3">+ </span><span class="s1">max</span><span class="s3">);</span>
+        <span class="s2">int </span><span class="s1">target </span><span class="s3">= </span><span class="s1">random</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">(</span><span class="s1">min</span><span class="s3">,</span><span class="s1">max</span><span class="s3">);</span>
+        <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;where will you shoot? enter and integer between &quot;</span><span class="s3">+</span><span class="s1">min</span><span class="s3">+</span><span class="s4">&quot; and &quot;</span><span class="s3">+</span><span class="s1">max</span><span class="s3">);</span>
+        <span class="s2">int </span><span class="s1">playershot </span><span class="s3">= </span><span class="s1">input</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">();</span>
+        <span class="s2">int </span><span class="s1">opshot </span><span class="s3">= </span><span class="s1">random</span><span class="s3">.</span><span class="s1">nextInt</span><span class="s3">(</span><span class="s1">min</span><span class="s3">, </span><span class="s1">max</span><span class="s3">);</span>
+
+
+
+        <span class="s2">if </span><span class="s3">(</span><span class="s1">playershot </span><span class="s3">&gt; </span><span class="s1">max </span><span class="s3">|| </span><span class="s1">playershot </span><span class="s3">&lt; </span><span class="s1">min</span><span class="s3">)</span>
+        <span class="s3">{</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;You entered an invalid input, and completely missed the target. You have been executed&quot;</span><span class="s3">);</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+        <span class="s3">}</span>
+
+
+<span class="s0">//distance calculations</span>
+        <span class="s2">int </span><span class="s1">playeracurracy </span><span class="s3">= </span><span class="s1">Math</span><span class="s3">.</span><span class="s1">abs</span><span class="s3">(</span><span class="s1">playershot</span><span class="s3">-</span><span class="s1">target</span><span class="s3">);</span>
+        <span class="s2">int </span><span class="s1">opacurracy </span><span class="s3">= </span><span class="s1">Math</span><span class="s3">.</span><span class="s1">abs</span><span class="s3">(</span><span class="s1">opshot</span><span class="s3">-</span><span class="s1">target</span><span class="s3">);</span>
+
+        <span class="s2">if </span><span class="s3">( </span><span class="s1">playeracurracy </span><span class="s3">&lt; </span><span class="s1">opacurracy</span><span class="s3">|| </span><span class="s1">opacurracy</span><span class="s3">==</span><span class="s5">0</span><span class="s3">)</span>
+        <span class="s3">{</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;You shot closer to the target, The target was at &quot;</span><span class="s3">+</span><span class="s1">target</span><span class="s3">+</span><span class="s4">&quot; you WIN&quot;</span><span class="s3">+</span><span class="s4">&quot;</span><span class="s2">\n</span><span class="s4">they shot at &quot;</span><span class="s3">+</span><span class="s1">opshot</span><span class="s3">);</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+        <span class="s3">}</span>
+
+        <span class="s2">else if</span><span class="s3">(</span><span class="s1">playeracurracy  </span><span class="s3">&gt; </span><span class="s1">opacurracy</span><span class="s3">|| </span><span class="s1">playeracurracy</span><span class="s3">==</span><span class="s5">0</span><span class="s3">)</span>
+        <span class="s3">{</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you LOSE, your opponent shot closer to the target; &quot;</span><span class="s3">+</span><span class="s4">&quot;target was at &quot;</span><span class="s3">+</span><span class="s1">target</span><span class="s3">+</span><span class="s4">&quot;, and your opponent shot at &quot;</span><span class="s3">+</span><span class="s1">opshot</span><span class="s3">);</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+        <span class="s3">}</span>
+        <span class="s2">else if</span><span class="s3">(</span><span class="s1">playeracurracy </span><span class="s3">== </span><span class="s1">opacurracy </span><span class="s3">)</span>
+        <span class="s3">{</span>
+            <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;you and your opponent shot equal distances away from the target. Due to failure to entertain, you were both forced to fight to the death!&quot;</span><span class="s3">);</span>
+            <span class="s2">if </span><span class="s3">(</span><span class="s1">injured </span><span class="s3">== </span><span class="s2">false</span><span class="s3">)</span>
+            <span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">print</span><span class="s3">(</span><span class="s4">&quot;</span><span class="s2">\n</span><span class="s4">&quot;</span><span class="s3">+</span><span class="s4">&quot;you won the fist fight and have won the games CONGRATS!&quot;</span><span class="s3">);</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+            <span class="s3">}</span>
+            <span class="s2">else</span><span class="s3">{</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">out</span><span class="s3">.</span><span class="s1">println</span><span class="s3">(</span><span class="s4">&quot;</span><span class="s2">\n</span><span class="s4">&quot;</span><span class="s3">+</span><span class="s4">&quot;due to you injuries, you lost the fist fight&quot;</span><span class="s3">);</span>
+                <span class="s1">System</span><span class="s3">.</span><span class="s1">exit</span><span class="s3">(</span><span class="s5">0</span><span class="s3">);</span>
+            <span class="s3">}</span>
+        <span class="s3">}</span>
+
+    <span class="s3">}</span>
+<span class="s3">}</span></pre>
+</body>
+</html>
